@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Workspace outputs (generated artifacts)
+_workspace/
+_workspace_prev_*/
+
+# Sample input SRT
+*.srt
